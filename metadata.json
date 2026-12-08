@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Taco Framework v6.0",
+  "description": "Offline-capable 3D Quantum-Cognitive desktop application with Hilbert space visualization, unitary Phi-layer transformations, entanglement telemetry, and high-thinking reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
